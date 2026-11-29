@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "Vľavo je aktuálna podoba stránky. Vpravo je návrh, ktorý môžete pred schválením upraviť.",
   "inbox.reviewGuest": "Hosť",
   "inbox.reviewLoadFailed": "Nepodarilo sa načítať rad návrhov na kontrolu.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Na vašu kontrolu nič nečaká.",
   "inbox.reviewStale": "Stránka sa zmenila",
   "inbox.reviewStaleHint": "Stránka sa od vytvorenia tohto návrhu zmenila. Skontrolujte rozdiely nižšie a pred schválením upravte výsledok.",

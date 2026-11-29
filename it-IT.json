@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "La pagina così com'è è sulla sinistra. Il suggerimento è sulla destra, e si può modificare prima di approvare.",
   "inbox.reviewGuest": "Ospite",
   "inbox.reviewLoadFailed": "Caricamento della coda di revisione non riuscito.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Non ci sono elementi in attesa della tua revisione.",
   "inbox.reviewStale": "Pagina modificata",
   "inbox.reviewStaleHint": "La pagina è cambiata da quando questo è stato suggerito. Controllare le differenze di seguito e regolare il risultato prima di approvare.",

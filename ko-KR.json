@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "왼쪽은 현재 페이지이고 오른쪽은 제안 내용입니다. 승인하기 전에 제안을 편집할 수 있습니다.",
   "inbox.reviewGuest": "게스트",
   "inbox.reviewLoadFailed": "검토 대기열을 불러오지 못했습니다.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "검토를 기다리는 항목이 없습니다.",
   "inbox.reviewStale": "페이지 변경됨",
   "inbox.reviewStaleHint": "제안 이후 페이지가 변경되었습니다. 아래의 차이를 확인하고 결과를 조정한 후 승인하세요.",

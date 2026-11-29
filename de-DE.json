@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "Links steht die Seite in ihrem aktuellen Zustand. Rechts steht der Vorschlag, den Sie vor dem Annehmen noch bearbeiten können.",
   "inbox.reviewGuest": "Gast",
   "inbox.reviewLoadFailed": "Die Prüfwarteschlange konnte nicht geladen werden.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Nichts wartet auf Ihre Prüfung.",
   "inbox.reviewStale": "Seite geändert",
   "inbox.reviewStaleHint": "Die Seite hat sich geändert, seit dies vorgeschlagen wurde. Prüfen Sie die Unterschiede unten und passen Sie das Ergebnis vor dem Annehmen an.",

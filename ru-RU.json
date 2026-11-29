@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "Слева страница в нынешнем виде. Справа предложение, и вы можете изменить его перед одобрением.",
   "inbox.reviewGuest": "Гость",
   "inbox.reviewLoadFailed": "Не удалось загрузить очередь рассмотрения.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Ничто не ожидает вашего рассмотрения.",
   "inbox.reviewStale": "Страница изменилась",
   "inbox.reviewStaleHint": "Страница изменилась с момента, когда это было предложено. Проверьте различия ниже и скорректируйте результат перед одобрением.",

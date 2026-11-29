@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "A página como está agora fica à esquerda. A sugestão fica à direita, e você pode editá-la antes de aprovar.",
   "inbox.reviewGuest": "Visitante",
   "inbox.reviewLoadFailed": "Não foi possível carregar a fila de revisão.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Nada está aguardando sua revisão.",
   "inbox.reviewStale": "A página foi alterada",
   "inbox.reviewStaleHint": "A página foi alterada desde que esta sugestão foi feita. Confira as diferenças abaixo e ajuste o resultado antes de aprovar.",

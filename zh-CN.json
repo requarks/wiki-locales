@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "当前页面显示在左侧。建议修改显示在右侧，你可以在批准前对其进行编辑。",
   "inbox.reviewGuest": "访客",
   "inbox.reviewLoadFailed": "加载审核队列失败。",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "没有内容等待你审核。",
   "inbox.reviewStale": "页面有变更",
   "inbox.reviewStaleHint": "自提出此建议以来，页面已发生更改。请在批准前查看下方的差异并调整结果。",

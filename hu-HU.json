@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "Az oldal jelenlegi tartalma bal oldalon. A javaslat jobb oldalon érhető el, és módosíthatod az elfogadás előtt.",
   "inbox.reviewGuest": "Vendég",
   "inbox.reviewLoadFailed": "Nem sikerült az ellenőrzésre váró tételek betöltése.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Nem vár semmi az ellenőrzésedre.",
   "inbox.reviewStale": "Oldal megváltozott",
   "inbox.reviewStaleHint": "Az oldal megváltozott a javaslat óta. Ellenőrizd az eltéréseket alább és igazítsd hozzá az eredményt elfogadás előtt.",

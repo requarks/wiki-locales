@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "صفحه همان‌گونه که هست در سمت چپ است. پیشنهاد در سمت راست است و می‌توانید پیش از پذیرش ویرایشش کنید.",
   "inbox.reviewGuest": "مهمان",
   "inbox.reviewLoadFailed": "بارگذاری صف بازبینی ناموفق بود.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "چیزی در انتظار بازبینی شما نیست.",
   "inbox.reviewStale": "صفحه تغییر کرد",
   "inbox.reviewStaleHint": "صفحه از زمانی که این پیشنهاد داده شد تغییر کرده است. تفاوت‌ها را در پایین ببینید و پیش از پذیرش نتیجه را تنظیم کنید.",

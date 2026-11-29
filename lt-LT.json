@@ -4121,6 +4121,7 @@
   "inbox.reviewDiffHint": "Kairėje – dabartinis puslapis. Dešinėje – pasiūlymas, kurį galite redaguoti prieš patvirtindami.",
   "inbox.reviewGuest": "Svečias",
   "inbox.reviewLoadFailed": "Nepavyko įkelti peržiūros eilės.",
+  "inbox.reviewNoLongerOpen": "This suggestion is no longer open for review.",
   "inbox.reviewNone": "Jūsų peržiūros niekas nelaukia.",
   "inbox.reviewStale": "Puslapis pasikeitė",
   "inbox.reviewStaleHint": "Puslapis pasikeitė nuo šio pasiūlymo pateikimo. Patikrinkite toliau pateiktus skirtumus ir pakoreguokite rezultatą prieš patvirtindami.",
