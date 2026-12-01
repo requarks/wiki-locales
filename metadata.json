@@ -11,7 +11,7 @@
   },
   {
     "file": "az-AZ.json",
-    "hash": "0bad8d55ea0f8acf7333fdd6ea7ead4ecca23cf6f476799f7b596d491a91943e",
+    "hash": "34ffd7fba4769897f1211fab3a6e2dfcb041020a4d393922474195ab98030c53",
     "completeness": 0
   },
   {
@@ -56,7 +56,7 @@
   },
   {
     "file": "es-ES.json",
-    "hash": "1f5550dc66185175fdb2c754eceb181b63f386cd510c6a846c868c7ae9a1960e",
+    "hash": "53f51cf2b0f0df8ee8d82c8302be01273265adbb04aa9003b66bd762c7fe6cad",
     "completeness": 8
   },
   {
@@ -261,8 +261,8 @@
   },
   {
     "file": "uk-UA.json",
-    "hash": "ad20695d6cea4f24ca68b2fce72462a3856af08b84dda149b74c5e66092ebb42",
-    "completeness": 63
+    "hash": "8d09d44b9675996e7a6ae77ba1b98ad98c0e194c78fa0de6eec697d177e376e1",
+    "completeness": 64
   },
   {
     "file": "vi-VN.json",
@@ -276,7 +276,7 @@
   },
   {
     "file": "zh-TW.json",
-    "hash": "144fded52c38150fe25b510bd44686035b1da696b10319aee3912c11f2fa669a",
-    "completeness": 10
+    "hash": "3fec4307f0d80e2d8d27b61711002277ee77d04f2fe78eba8f4b3f202e953245",
+    "completeness": 11
   }
 ]

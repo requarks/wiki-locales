@@ -1,5 +1,5 @@
 {
-  "admin.adminArea": "Administration Area",
+  "admin.adminArea": "",
   "admin.analytics.active": "Collecting",
   "admin.analytics.enabled": "Active",
   "admin.analytics.enabledHint": "Serve this provider's tracking code with every page of this site.",
