@@ -236,7 +236,7 @@
   },
   {
     "file": "sv-SE.json",
-    "hash": "aa973e1f17158fc48e5460371bdefd9c6af271383439b598128066e0a57b601d",
+    "hash": "cf7a691ce49e68b85cca1b0267988bf1ce686bafc4a5fe99650ad859e6683b34",
     "completeness": 0
   },
   {
@@ -261,8 +261,8 @@
   },
   {
     "file": "uk-UA.json",
-    "hash": "4a3fb25705b4fd6fe83e435cbac0a0e64eb13818b6382602c76a8b1855bbfbe1",
-    "completeness": 44
+    "hash": "ad20695d6cea4f24ca68b2fce72462a3856af08b84dda149b74c5e66092ebb42",
+    "completeness": 63
   },
   {
     "file": "vi-VN.json",

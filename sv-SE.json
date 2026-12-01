@@ -135,7 +135,7 @@
   "admin.audit.actions.addLiveNoteImage": "Added an image to a live note",
   "admin.audit.actions.applySiteTocDepth": "Applied a ToC depth to all pages of a site",
   "admin.audit.actions.approvePageEdit": "Approved an edit suggestion",
-  "admin.audit.actions.assignUserToGroup": "Added a user to a group",
+  "admin.audit.actions.assignUserToGroup": "Lade till en användare i en grupp",
   "admin.audit.actions.cancelJob": "Cancelled a pending job",
   "admin.audit.actions.changeLiveNoteAccess": "Changed who can use a live note",
   "admin.audit.actions.changePassword": "Changed their own password",
