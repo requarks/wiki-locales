@@ -56,8 +56,8 @@
   },
   {
     "file": "es-ES.json",
-    "hash": "e3d7e8eb7977860151bc8f6b3ba0d67599ec63cf70ee7df7f94e66a369e61a55",
-    "completeness": 8
+    "hash": "8f1004f1b21be6f86f6068f46840fd54c0c011b4eabeee8feaa0e9608c8e3b3f",
+    "completeness": 26
   },
   {
     "file": "et-EE.json",
@@ -261,8 +261,8 @@
   },
   {
     "file": "uk-UA.json",
-    "hash": "acc21240632d4e5d62eeffc7aff969414b768c5e94f21f2c1bb00157bdff2058",
-    "completeness": 63
+    "hash": "9cf9c22c33255eade404b9188cbcfee21bc702ea197d8aeccda73173a29c1575",
+    "completeness": 66
   },
   {
     "file": "vi-VN.json",
