@@ -1276,7 +1276,7 @@
   "admin.notifications.statusHint": "Comment se fait la livraison sur cette instance",
   "admin.notifications.subtitle": "How notifications are kept and emailed on this instance",
   "admin.notifications.title": "Notifications",
-  "admin.notifications.warnings.plainHttp": "Links in emails are built from a base URL that is not HTTPS. Gmail ignores one-click unsubscribe on such links. Set an HTTPS base URL under Admin → Mail.",
+  "admin.notifications.warnings.plainHttp": "Les liens dans les emails sont construits à partir d'une URL de base qui n'est pas HTTPS. Gmail ignore la désinscription en un clic sur ces liens. Définissez une URL de base HTTPS sous Admin → Mail.",
   "admin.notifications.warnings.wildcardHostname": "A site answers to any hostname and no base URL is set under Admin → Mail, so its notification emails have no address to link to and are not sent.",
   "admin.rendering.subtitle": "Configure the content rendering pipeline",
   "admin.rendering.title": "Rendu",
