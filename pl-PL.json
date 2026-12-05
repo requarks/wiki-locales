@@ -433,7 +433,7 @@
   "admin.blocks.subtitle": "Zarządzaj dynamicznymi komponentami dostępnymi do użytku na stronach.",
   "admin.blocks.title": "Bloki treści",
   "admin.comments.active": "W użyciu",
-  "admin.comments.builtInInfo": "Comments are stored in this wiki and shown on a Talk tab beside the article. Who may read, write and moderate them is decided by the read, write and manage comments page rules.",
+  "admin.comments.builtInInfo": "Comments are stored in this wiki and shown on a Talk tab beside the article. Who may read, write and moderate them is decided by the read, write and manage comments page rules, and only on pages the reader may read.",
   "admin.comments.disabledWarn": "Comments are switched off for this site under General → Features, so none of this has any effect until they are switched back on.",
   "admin.comments.inactive": "Nieużywane",
   "admin.comments.incomplete": "Incomplete",
