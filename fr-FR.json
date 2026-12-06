@@ -1235,7 +1235,7 @@
   "admin.navigation.removePagesFromParentMenu": "Supprimer des pages du menu parent direct lors de la suppression",
   "admin.navigation.removePagesFromParentMenuHint": "Lorsqu'une page est supprimée, supprimez les liens vers celle-ci dans le menu de navigation de son dossier parent direct. Lorsqu'un dossier est supprimé, supprimez les éléments de menu qui ouvrent son menu de navigation.",
   "admin.navigation.showFolderPages": "Afficher dans cette section du dossier",
-  "admin.navigation.showFolderPagesHint": "Show an \"In this folder\" section at the top of the sidebar on a page that has a folder at the same path, listing the pages in that folder the reader may open.",
+  "admin.navigation.showFolderPagesHint": "Afficher une section \"Dans ce dossier\" en haut de la barre latérale sur une page qui a un dossier au même chemin et y montrer les pages de ce dossier que le lecteur peut ouvrir.",
   "admin.navigation.showParentLink": "Afficher Aller au lien parent",
   "admin.navigation.showParentLinkHint": "Afficher un lien « Monter » en haut de chaque menu de navigation autre que le menu racine, menant à la page ou au dossier au-dessus de celui auquel le menu appartient. Dans un menu ouvert à partir d'un élément de menu, le lien « Revenir en arrière » prend sa place.",
   "admin.navigation.subtitle": "Gérer les menus de navigation de votre site wiki",
