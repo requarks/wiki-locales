@@ -76,8 +76,8 @@
   },
   {
     "file": "fr-FR.json",
-    "hash": "98d3117df58ab080786f1273656ac423f96a8c7582e09a0f56809cd9d800eb4e",
-    "completeness": 49
+    "hash": "548df3a18fbf469e323e0c698478367a742f659285aec5ae730581ff6758d3d3",
+    "completeness": 55
   },
   {
     "file": "ga-IE.json",
@@ -176,7 +176,7 @@
   },
   {
     "file": "nl-NL.json",
-    "hash": "73c23584e1fcad4356f492d0202bcfeaf8984eed31e8420b5e15ae58c88635a3",
+    "hash": "403790fd488b3700480f096101befd24a4473d0ee9c81a84c112019f09c42009",
     "completeness": 6
   },
   {
