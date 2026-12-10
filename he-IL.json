@@ -5,7 +5,7 @@
   "admin.analytics.enabledHint": "יש להציג את קוד המעקב של ספק זה בכל דף באתר זה.",
   "admin.analytics.inactive": "לא פעיל",
   "admin.analytics.incomplete": "חסרים נתונים",
-  "admin.analytics.loadFailed": "Could not load the analytics configuration.",
+  "admin.analytics.loadFailed": "לא ניתן היה לטעון את תצורת הניתוח.",
   "admin.analytics.missingFields": "לא יאספו נתונים עד למילוי הפרטים הבאים: {fields}",
   "admin.analytics.multipleWarn": "כל ספק פעיל מוסיף קוד מעקב משלו. הפעלת מנהל תגיות, כמו גם התגים שהוא כבר טוען, יספרו כל צפייה בדף פעמיים.",
   "admin.analytics.providerConfiguration": "תצורת ספק",
