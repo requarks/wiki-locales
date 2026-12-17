@@ -76,7 +76,7 @@
   },
   {
     "file": "fr-FR.json",
-    "hash": "36b47bfe6312e40975b992807cfa25dc1feb385decce644181c424fce5872019",
+    "hash": "76468e872d806c230ff30bc06446e7e070ad714b44efdc110a986bf70cda3e1c",
     "completeness": 46
   },
   {
@@ -216,8 +216,8 @@
   },
   {
     "file": "sk-SK.json",
-    "hash": "ef8c9702cc6787142f860d9a3c4793b77a1a0010f522f8f1b2a2f33d8ffd211d",
-    "completeness": 68
+    "hash": "56ec41f670447066aea2c1fcf4e5a9bd5c360e7ab7e48fb4fa93689bf41f10c8",
+    "completeness": 93
   },
   {
     "file": "sl-SI.json",
@@ -236,8 +236,8 @@
   },
   {
     "file": "sv-SE.json",
-    "hash": "426ee094aba642706b03cb78efc5acfaf38551435b34167422683182a68c89f0",
-    "completeness": 75
+    "hash": "ccb832c35ef04a69d3265721cc7a64fe44eef7171e338e0e60367a2e81a30b98",
+    "completeness": 78
   },
   {
     "file": "ta-IN.json",
