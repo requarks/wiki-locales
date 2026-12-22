@@ -1281,7 +1281,7 @@
   "admin.notifications.saveFailed": "Failed to save the notification settings.",
   "admin.notifications.saveSuccess": "Paramètres de notification enregistrés.",
   "admin.notifications.sections": "Catégories",
-  "admin.notifications.sectionsHint": "What each category under Profile → Notifications may deliver",
+  "admin.notifications.sectionsHint": "Ce que chaque catégorie sous Profil → Notifications peut fournir",
   "admin.notifications.sectionsInfo": "Off hides a category from every profile and sends nothing for it. In-App Only hides its email switches and sends no email for it, including emails already waiting. Nobody's own choices are changed, so they apply again once a category is turned back on.",
   "admin.notifications.sent": "Envoyé",
   "admin.notifications.settings": "Paramètres",
