@@ -111,8 +111,8 @@
   },
   {
     "file": "hu-HU.json",
-    "hash": "da03b558568c81e460b5c5e03448bef9302ce84f96c8bda66cc847fb9b3a72e8",
-    "completeness": 97
+    "hash": "c5769149000bb51a814c1a9514a2235f19b03f8448444fa5e60512c515a4b325",
+    "completeness": 98
   },
   {
     "file": "hy-AM.json",
@@ -236,8 +236,8 @@
   },
   {
     "file": "sv-SE.json",
-    "hash": "f2ff7aae5ffa5b4e2c0b6af0c5d79543886edddd131ce03c1176d99f23aaca9b",
-    "completeness": 90
+    "hash": "4192dbfddac2ef977bb2fd6d46f1162c1a6781b6cb9b95809e27b67cb89f5ecb",
+    "completeness": 100
   },
   {
     "file": "ta-IN.json",
