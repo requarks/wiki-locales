@@ -6773,7 +6773,7 @@
   "tools.ipv4Subnet.total": "Totalt antal adresser",
   "tools.ipv4Subnet.wildcard": "Jokerteckenmask",
   "tools.ipv6.address": "IPv6-adress",
-  "tools.ipv6.addressHint": "Valfri notation, eventuellt följd av en prefixlängd som /48. Om ingen anges används /64.",
+  "tools.ipv6.addressHint": "Valfri notation, som kan följas av en prefixlängd som /48. Om ingen anges används /64.",
   "tools.ipv6.addressSection": "Adress",
   "tools.ipv6.binary": "Binär",
   "tools.ipv6.canonical": "Kanonisk form (RFC 5952)",
